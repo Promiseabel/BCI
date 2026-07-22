@@ -1,0 +1,34 @@
+# Virtual environments
+eeg-decoder-env/
+venv/
+.venv/
+env/
+
+# Downloaded / cached datasets (auto-fetched by main.py via moabb/MNE)
+data/
+*.mat
+*.fif
+*.fif.gz
+*.edf
+*.gdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# MNE / matplotlib cache
+.mne/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
